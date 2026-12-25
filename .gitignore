@@ -1,0 +1,26 @@
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+session*
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local virtual environments and tooling
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
