@@ -1,13 +1,15 @@
 services:
-  - type: worker
+  - type: web
     name: telegram-userbot
     runtime: python
+    plan: free
     buildCommand: pip install -r requirements.txt
     startCommand: python main.py
+    healthCheckPath: /
     envVars:
       - key: API_ID
         sync: false
       - key: API_HASH
         sync: false
-      - key: SESSION_NAME
-        value: userbot
+      - key: SESSION_STRING
+        sync: false
